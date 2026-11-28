@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Unit tests are tracked; demo material stays local only
+examples/
+
+# Run output — evidence/ is tracked (committed evidence), root strays are not
+.aitestkit/
+/results.json
+/results.jsonl
+aitestkit-report.html
+junit.xml
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
